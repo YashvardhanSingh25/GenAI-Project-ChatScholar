@@ -1,0 +1,17 @@
+Flask
+flask-cors
+gunicorn
+groq
+python-dotenv
+langchain
+langchain-classic
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+PyPDF2
+numpy
+requests
